@@ -1,6 +1,6 @@
 const LINKS = {
   twitter: 'https://x.com/watermeowmeow',
-  pumpfun: 'https://pump.fun',
+  pumpfun: 'https://pump.fun/coin/Cg6Ufgjq4s8DaLCmkBdLSSewkh23C8ndogkrHzdUpump',
 };
 
 function updateLinks(links = LINKS) {
