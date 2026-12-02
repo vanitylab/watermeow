@@ -1,4 +1,3 @@
-// EDITE OS LINKS AQUI:
 const LINKS = {
   twitter: 'https://x.com/watermeowmeow',
   pumpfun: 'https://pump.fun',
