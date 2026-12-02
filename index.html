@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Watermelon. Cat. Happy. Welcome to Watermeow.">
+  <title>Watermeow! 🍉</title>
+  <link rel="icon" href="assets/watermeow.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;700;900&family=Yuyu+Short&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="wordmark" href="#" aria-label="Watermeow home"><img src="assets/watermeow.png" alt="Watermeow" width="64" height="64"></a>
+    <button id="sound" type="button" aria-pressed="false">sound: off ♫</button>
+  </header>
+  <main>
+    <p class="eyebrow" lang="ja">スイカ！ネコ！ハッピー！</p>
+    <h1>Water<span>meow!</span></h1>
+    <p class="subtitle">no thoughts. just watermelon.</p>
+    <div class="stage">
+      <span class="scribble left" aria-hidden="true">にゃん!<br><small>♡ ♡ ♡</small></span>
+      <button class="cat" id="cat" aria-label="Make Watermeow dance faster" type="button"><img src="assets/watermeow.png" alt="A happy low poly watermelon cat with watermelon slice ears" draggable="false"></button>
+      <span class="scribble right" aria-hidden="true">100%<br><small>めちゃかわ</small></span>
+    </div>
+    <p class="chant" lang="ja">にゃん！にゃん！ウォーターミャオ！</p>
+    <nav aria-label="Watermeow links">
+      <a data-link="twitter" href="https://x.com/watermeowmeow" target="_blank" rel="noopener noreferrer">twitter / x</a>
+      <a class="pink" data-link="pumpfun" href="https://pump.fun" target="_blank" rel="noopener noreferrer">pump.fun</a>
+    </nav>
+    <div class="video-wrap"><video id="video" src="assets/watermeow.mp4" controls playsinline preload="metadata" aria-label="Watermeow video"></video></div>
+    <p class="hint" id="hint">tap anywhere for a little meow music ♫</p>
+  </main>
+  <footer><span>watermelon outside. kitty inside.</span><span>🍉 + 🐈 = ♡</span></footer>
+  <div class="ticker" aria-hidden="true"><div>WATERMEOW! ♡ スイカ！ネコ！ハッピー！ ♡ WATERMEOW! ♡ にゃん！にゃん！ ♡ WATERMEOW! ♡ スイカ！ネコ！ハッピー！ ♡ WATERMEOW! ♡ にゃん！にゃん！ ♡ </div></div>
+  <audio id="music" src="assets/meow.mp3" preload="auto" loop></audio>
+</body>
+</html>
